@@ -1,3 +1,5 @@
+![Jonny Giaretta: electrical, software and AI, learned through hands-on projects](banner.png)
+
 # Hi, I'm Jonny
 
 I'm from Brazil, and I'm preparing to study Electrical Engineering in the United States, with a target start of Fall 2027.
